@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D1B"/>
+      <stop offset=".55" stop-color="#11152B"/>
+      <stop offset="1" stop-color="#071B2B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="250" y1="80" x2="900" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset=".5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#6366F1" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#94A3B8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <circle cx="920" cy="120" r="270" fill="url(#glow)"/>
+  <circle cx="1080" cy="300" r="180" fill="url(#glow)"/>
+
+  <g opacity=".55" stroke="url(#accent)" stroke-width="1.2">
+    <path d="M820 75L900 115L980 75L1060 115L1140 75"/>
+    <path d="M900 115L900 205L980 245L1060 205L1060 115"/>
+    <path d="M980 75L980 245"/>
+  </g>
+
+  <g fill="#67E8F9">
+    <circle cx="820" cy="75" r="3"/>
+    <circle cx="900" cy="115" r="3"/>
+    <circle cx="980" cy="75" r="3"/>
+    <circle cx="1060" cy="115" r="3"/>
+    <circle cx="1140" cy="75" r="3"/>
+    <circle cx="900" cy="205" r="3"/>
+    <circle cx="980" cy="245" r="3"/>
+    <circle cx="1060" cy="205" r="3"/>
+  </g>
+
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="76" y="91" fill="#67E8F9" font-size="15" font-weight="600" letter-spacing="4">HELLO, WORLD!</text>
+    <text x="72" y="157" fill="#F8FAFC" font-size="53" font-weight="700">Anshuman Singh</text>
+    <rect x="76" y="181" width="64" height="3" rx="2" fill="url(#accent)"/>
+    <text x="76" y="222" fill="#CBD5E1" font-size="21">BTech CSE Student  ·  Python Developer</text>
+    <text x="76" y="253" fill="#94A3B8" font-size="18">AI/ML  ·  Backend Engineering  ·  Research</text>
+    <text x="76" y="303" fill="#67E8F9" font-size="13" letter-spacing="2">BUILDING • LEARNING • EXPLORING</text>
+  </g>
+
+  <g font-family="monospace" font-size="13" fill="#A5B4FC" opacity=".8">
+    <text x="900" y="290">01001000 01001001</text>
+    <text x="900" y="311">01000011 01010011</text>
+  </g>
+
+  <circle cx="1100" cy="40" r="4" fill="#22D3EE">
+    <animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</svg>
